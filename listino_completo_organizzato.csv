@@ -1,0 +1,506 @@
+﻿Famiglia;Sigla;Prodotto;Tariffa Anno 1;Tariffa Anni Succ.;Tariffa Mensile;Validità;Descrizione e Note;Sconto %;Tipo Servizio
+Intelligenza Artificiale;AI-ADISET;Assistente Digitale Intelligente set;863.0;;;una tantum;Implementazione e fine tuning dell'ADI nel Sito Web del Cliente;20%;P
+Intelligenza Artificiale;AI-ADIABB;Assistente Digitale Intelligente Abb.;1399.0;1399.0;117.0;ann/pluri/rt;Hosting, Tocken, Ticket di assistenza e update continuativo dell'Agente Virtuale;no sconto;O
+Intelligenza Artificiale;AI-ADPSET;Assistente Digitale Pro set.;1238.0;;;una tantum;Implementaz. e fine tuning dell'ADP nel Sito Cliente e social, Attivaz. dettatura vocale;20%;P
+Intelligenza Artificiale;AI-ADPABB;Assistente digitale Pro Abb.;1899.0;1899.0;158.0;ann/pluri/rt;Hosting, Tocken. Ticket di assistenza e update continuativo dell'Agente Virtuale;no sconto;O
+Intelligenza Artificiale;AI-ESC;Intelligenza Artificiale Ecosystem;prev.;prev.;prev.;una tantum;Sviluppo e implementazione del progetto oggetto dell'Audit;no sconto;O
+Intelligenza Artificiale;AI-ADLSET;Assistente Digitale Intelligentelight set;613.0;613.0;;una tantum;Implementazione e fine tuning dell'ADI nel Sito Web del Cliente;20%;P
+Intelligenza Artificiale;AI-ADLABB;Assistente Digitale Intelligentelight abb;999.0;999.0;83.0;ann/plurirt/;Hosting, Tocken, Ticket di assistenza e update continuativo dell'Agente Virtuale;no sconto;O
+Intelligenza Artificiale;AI-CAL;Assistente Digitale Calendario Prenotazioni;390.0;;;una tantum;sigla secondaria compatibile con Al-ADLABB e Al-ADIABB;no sconto;O
+Intelligenza Artificiale;AI-CH+;Assistente Digitale Attivazione canali agg.VI;450.0;;;una tantum;Canali: FB, Instagram, Whatsapp) sigla secondaria compatibile con Al-ADLABB e Al-ADIABB;no sconto;O
+Intelligenza Artificiale;AI-MESS10;Assistente Digitale-slot messaggi agggiuntivi;290.0;;;una tantum;Compatibile con tutte le sigle-ABB;no sconto;O
+Si!4Business;SI4BCN;Si4Business Contact;590.0;590.0;57.0;ann/pluri/rt;include: video tutorial formazione, 1.000 sms e 1.000 volantini formato A5;no sconto;P
+Si!4Business;SI4BCNM;Si4Business Connecting Mantenimento;590.0;590.0;57.0;ann/pluri/rt;sigla di mantenimento, da utilizzare solo per rinnovi e a/s;no sconto;P
+Si!4Business;SI4BLD;Si4Business Lead;790.0;790.0;76.0;ann/plurirt/;include servizi Si4BCN+engagers e 15.000 mail/mese;no sconto;P
+Si!4Business;SI4BLDM;Si4Business Lead Mantenimento;790.0;790.0;76.0;ann/plurirt/;sigla di mantenimento, da utilizzare solo per rinnovi e a/s;no sconto;P
+Si!4Business;SI4BEN;Si4Business Engage;990.0;990.0;95.0;ann/pluri/rt;include Si4BLD+1000 sms aggiunt.vi, 250 fid. card, 1.000 appuntam.ti/mese;no sconto;P
+Si!4Business;SI4ENM;Si4Business Engage Mantenimento;990.0;990.0;95.0;ann/plurirt/;sigla di mantenimento, da utilizzare solo per rinnovi e a/s;no sconto;P
+Si!4Business Optional;SI4BLAND;Si4Business Landing Page;190.0;;;una tantum;nr 1 landing page per campagne sms e mail;no sconto;P
+Si!4Business Optional;SI4B-ASS;Si4Business formazione e assistenza;190.0;;;una tantum;prodotto IN CONCESSIONE-1 ora di formazione e assistenza;no sconto;O
+Si!4Business Optional;SI4BSMS3;Si4Business ricarica 3000 sms;215.0;;;una tantum;prodotto IN CONCESSIONE pagamento anticipato - Ricariche SMS;no sconto;C
+Si!4Business Optional;SI4BSMS5;Si4Business ricarica 5000 sms;360.0;;;una tantum;prodotto IN CONCESSIONE pagamento anticipato Ricariche SMS;no sconto;C
+Si!4Business Optional;SI4BSMS10;Si4Business ricarica 10000 sms;700.0;;;una tantum;prodotto IN CONCESSIONE pagamento anticipato Ricariche SMS;no sconto;C
+Si!4Business Optional;SI4BSMS50;Si4Business ricarica 50000 sms;3450.0;;;una tantum;prodotto IN CONCESSIONE pagamento anticipato Ricariche SMS;no sconto;C
+Si!4Business Optional;SI4BDEM40;Si4Business ricarica 40.000 email/mese;290.0;290.0;28.0;ann/pluri/rt;pagamento anticipato compatibile con Si4B Lead e Engage;no sconto;C
+Si!4Business Optional;SI4BDEM60;Si4Business ricarica 60.000 email/mese;450.0;450.0;43.0;ann/pluri/rt;pagamento anticipato compatibile con Si4B Lead e Engage;no sconto;C
+Si!4Business Optional;SI4BDEM100;Si4Business ricarica 100.000 email/mese;800.0;800.0;77.0;ann/plurirt/;pagamento anticipato compatibile con Si4B Lead e Engage;no sconto;C
+Si!4Business Optional;SI4BCAL15;Si4Business Calendar 1500 app.ti/mese;490.0;490.0;47.0;ann/plurirt/;ampliamento nr. appuntamenti/mese Calendar-solo per Si4B Engage;no sconto;C
+Si!4Business Optional;SI4BCAL25;Si4Business Calendar 2500 app.ti/mese;690.0;690.0;66.0;ann/pluri/rt;ampliamento nr. appuntamenti/mese Calendar-solo per Si4B Engage;no sconto;C
+Si!4Business Optional;SI4BFID5;Si4Business Fidelity Card 500;250.0;;;una tantum;ampliamento nr. fidelity card attivabili solo per Si4B Engage;no sconto;C
+Si!4Business Optional;SI4BFID10;Si4Business Fidelity Card 1000;400.0;;;una tantum;ampliamento nr. fidelity card attivabili solo per Si4B Engage;no sconto;C
+Si!4Business Optional;SI4BFID20;Si4Business Fidelity Card 2000;700.0;;;una tantum;ampliamento nr. fidelity card attivabili solo per Si4B Engage;no sconto;C
+Instatrust;ISTQQ;Instatrust Questionario e QR Code;600.0;600.0;58.0;ann/plurirt/;include analisi intelligenza artificiale;max 10%;P
+Instatrust;ISTBS;Instatrust Business Suite;722.0;722.0;69.0;ann/pluri/rt;Questionario gradimento, QR Code, Multipiattaforma, Analisi IA;max 10%;P
+Instatrust;ISTPS;Instatrust Premium Suite;833.0;833.0;80.0;ann/pluri/rt;Questionari, QR Code, Analisi IA, Multipiattaforma e Instatrust Box (include sigla ISTBXO);max 10%;P
+Instatrust;ISTBX;Instatrust Box;190.0;190.0;18.0;ann/pluri/rt;espositori, vetrofanie e biglietti da visita. Inclusa con ISTPS. Compatibile con ISTQQ e ISTBS;no sconto;O
+eCommerce Pack;PKEC-SMART;eCommerce pack Smart;2190.0;890.0;148.0;RT ann/pluri;ECSmart-, A-MAILS, EC-FORM, EC-ASS1, MOD1, EC-Paya, EC-Soc, EC-SocSet, EC-Speed, SOC-SHOP;no sconto;P
+eCommerce Pack;PKEC-SMARTM;eCommerce pack Smart mantenim.;890.0;890.0;85.0;RT ann/pluri;EC-SmartMA, -MAILSM, EC-ASS1, MOD1, EC-SocM;no sconto;P
+eCommerce Pack;PKEC-APP;eCommerce pack App;2990.0;990.0;191.0;RT ann/pluri;APP4MS, A-MAILS, EC-FORM, EC-ASS1, BPP, MOD1, ESPX, ROLL, BGL1, QRC;no sconto;P
+eCommerce Pack;PKEC-APPM;eCommerce pack App mantenim.;990.0;990.0;95.0;RT ann/pluri;APP4MS-M, A-MAILS-M, EC-ASS1, MOD1;no sconto;P
+eCommerce Pack;PKEC-GLOB;eCommerce pack Global;3890.0;1390.0;253.0;RT ann/pluri;ECGLOB-, A-MAILS, EC-PlugAMM+EC-PLugAMMSET, EC-FORM, etc.;no sconto;P
+eCommerce Pack;PKEC-GLOBM;eCommerce pack Global mantenim;1390.0;1390.0;133.0;RT ann/pluri;EC-GLOBM, A-MAILS-M, EC-PlugAMM-M, EC-ASS1, MOD1, etc.;no sconto;P
+eCommerce Pack;PKEC-UNI;eCommerce pack Unica;7990.0;2290.0;493.0;RT ann/pluri;EC-UNICA, A-MAILS, EC-PlugAMM+EC-PLugAMMSET, etc.;no sconto;P
+eCommerce Pack;PKEC-UNIM;eCommerce pack Unica mantenim.;2290.0;2290.0;219.0;RT ann/pluri;EC-UNICA, A-MAILS, EC-PlogAMMM, EC-ASS1, MOD2, etc.;no sconto;P
+eCommerce Stand Alone;APP4MSL;App4Me Shop Lite;2090.0;590.0;128.0;RT ann/pluri;Solo PWA, Acquisti in App, Include CPP+CPP-SET;10%;P
+eCommerce Stand Alone;APP4MSL-M;App4Me Shop Lite mantenimento;590.0;590.0;57.0;RT ann/pluri;Mantenimento PWA, include CPP;no sconto;P
+eCommerce Stand Alone;APP4MS;App4Me Shop;2647.0;817.0;166.0;RT ann/pluri;Mobile App IOS e Android, PWA, Acquisti in App, Include CPP+CPP-SET;10%;P
+eCommerce Stand Alone;APP4MS-M;App4Me Shop Mantenimento;817.0;817.0;78.0;RT ann/pluri;Mantenimento App iOS, Android e PWA Include CPP;No sconto;P
+eCommerce Stand Alone;EC-SMART;Smart eCommerce;1647.0;677.0;111.0;RT ann/pluri;Smart eCommerce realizzazione. Include CPP+CPP-SET;No sconto;P
+eCommerce Stand Alone;EC-SMARTM;Smart eCommerce mantenimento;677.0;677.0;65.0;RT ann/pluri;Smart eCommerce mantenimento. Include CPP;No sconto;P
+eCommerce Stand Alone;EC-GLOB;Global eCommerce;2657.0;1017.0;176.0;RT ann/pluri;Prestashop. Pag contatti +1 pag aggiuntiva, catalogo max 5 gb. Include CPP+CPP-SET;10%;P
+eCommerce Stand Alone;EC-GLOBM;Global eCommerce Mantenimento;1017.0;1017.0;97.0;RT ann/pluri;sigla da utilizzare solo per commissioni a/s. Include CPP;No sconto;P
+eCommerce Stand Alone;EC-UNICA;Unica eCommerce realizzazione;3657.0;1017.0;224.0;RT ann/pluri;Unica eCommerce Realizzazione. Include CPP+CPP-SET, EC-GlobD;No sconto;P
+eCommerce Stand Alone;EC-UNICAM;Unica eCommerce mantenimento;1017.0;1017.0;97.0;RT ann/pluri;Unica eCommerce mantenimento, Include CPP;No sconto;P
+eCommerce Stand Alone;EC-SMA;Store Manager Analisi;690.0;;;una tantum;Store Manager Analisi;No sconto;O
+eCommerce Stand Alone;EC-Pro;E-Commerce Custom;prev;prev;prev;annuale;Progetto eCommerce customizzato. Include CPP+CPP-SET;NO sconto;P
+eCommerce Stand Alone;EC-ProM;E-Commerce Custom Mantenimento;prev.;prev.;prev.;annuale;sigla da utilizzare solo per commissioni a/s. Include CPP;NO sconto;P
+eCommerce Optional;MOD 5 (N);Interventi per modifiche e aggiornamenti (5 ore);400.0;;;una tantum;Gli interventi decadono a 12 mesi dalla data firma comm.ne.;no sconto;P
+eCommerce Optional;APP4MSL-R;App4Me Shop Lite restyling;550.0;;;una tantum;Compatibile con App Me Shop Lite;no sconto;P
+eCommerce Optional;APP4MS-R;App4Me Shop restyling;600.0;;;una tantum;Compatibile con App4Me Shop;no sconto;P
+eCommerce Optional;A-MAIL1(N);Apertura nr 1 mailbox fino a 1 Gb;20.0;20.0;2.0;ann/plurirt/;Mailbox non espandibile. Nr. 1 casella inclusa con ogni sizsite, ecommerce e si-lang;no sconto;P
+eCommerce Optional;A-MAIL1-M(N);Mantenimento nr 1 mailbox fino a 1 Gb;20.0;20.0;2.0;ann/pluri/rt;Mantenimento mailbox fino 1gb;no sconto;P
+eCommerce Optional;A-MAILS(N);Apertura mailbox espandibile fino a 5 Gb;30.0;30.0;3.0;ann/plurirt/;Attivazione mailbox e invio guide di configurazione;no sconto;P
+eCommerce Optional;A-MAILS-M(N);Mantenimento mail box espandibile fino a 5 Gb;30.0;30.0;3.0;ann/plurirt/;Mantenimento mailbox fino 5 gb;no sconto;P
+eCommerce Optional;A-MAIL50(N);Apertura mailbox espandibile fino a 50 Gb;50.0;50.0;5.0;ann/plurirt/;Attivazione mailbox e invio guide di configurazione;no sconto;P
+eCommerce Optional;A-MAIL-50M(N);Mantenimento mailbox espandibile fino a 50 Gb;50.0;50.0;5.0;ann/pluri/rt;Mantenimento mailbox fino a 50 Gb;no sconto;P
+eCommerce Optional;BPP;Apertura Blog Page;190.0;0.0;9.0;ann/plurirt/;Predisposizione e attivazione sezione Blog;no sconto;P
+eCommerce Optional;CPA (N);Content Page Aggiuntiva;190.0;;;ann/plurirt/;N. 1 pagina di contenuti aggiuntiva. Include lo sviluppo di testi originali;no sconto;P
+eCommerce Optional;CPP;Cookie Solution e Gen. Privacy e Cookie Policy;27.0;27.0;14.0;RT ann/pluri;Da abbinare a CPP-SET: Inclusa in tutte le sigle principali eCommerce S12Site;no sconto;NP
+eCommerce Optional;CPP-SET;CPP Implementazione nel sito;130.0;;;una tantum;IN CONCESSIONE da abbinare obbligatoriamente a CPP;no sconto;C
+eCommerce Optional;CPP-TRAD;CPP licenza agg va lingua straniera;27.0;27.0;3.0;RT ann/pluri;licenza aggiuntiva iubenda da abbinare a CPP CPPTSET;no sconto;NP
+eCommerce Optional;CPP-TSET;CPP licenza ang va implementazione nel sito;70.0;;;una tantum;IN CONCESSIONE-da abbinare obbligatoriamente a CPP-TRAD;no sconto;C
+eCommerce Optional;DOM;Registrazione Dominio aggiuntiva;40.0;40.0;4.0;RT ann/pluri;Dominio aggiuntivo (con eventuale re-direct al dominio principale);no sconto;P
+eCommerce Optional;DOMHM;Mantenimento Dominio aggiuntivo;40.0;40.0;4.0;RT ann/pluri;Mantenimento dominio aggiuntivo (con eventuale re-direct al dominio principale);no sconto;P
+eCommerce Optional;DOMR;Dominio ripristino;100.0;;;una tantum;Ripristino dominio;no sconto;P
+eCommerce Optional;DVSet (n);Duplicazione sito in lingua (per lingua);490.0;0.0;23.0;RT ann/pluri;Traduzione del sito in altra lingua;no sconto;P
+eCommerce Optional;EC-Ama;Acquisto licenza plugin sincro Amazon;249.0;150.0;19.0;RT ann/pluri;Compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;NP
+eCommerce Optional;EC-AmaM;Mantenimento licenza plugin sincro Amazon;179.0;150.0;16.0;RT ann/pluri;Compatibile con EC-Glob, ECLmica-, EC-Pro;no sconto;NP
+eCommerce Optional;EC-AmaGes;Gestione sincro account Amazon;390.0;;;una tantum;Secondaria a EC-Ama. Max 2 stati attivabili per ogni sigla. Compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;P
+eCommerce Optional;EC-ASS1;Assistenza Operatore-1 ora;90.0;;;una tantum;Le ore di assistenza decadono dopo 12 mesi dalla data firma commune. Incompatibile con sigle App4ME;no sconto;O
+eCommerce Optional;EC-ASS5;Assistenza Operatore-5 ore;400.0;;;una tantum;L'assistenza decade a 12 mesi dalla data firma comm.ne. Incompatibile con sigle App4ME;no sconto;O
+eCommerce Optional;EC-B2B;Attivazione listini differenziati per gruppo utenti;500.0;250.0;36.0;RT ann/pluri;Compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;P
+eCommerce Optional;EC-B2BM;Mantenimento listini differenziati per gruppo utenti;250.0;250.0;24.0;RT ann/pluri;Compatibile con EC-Giob, EC-Linica, EC-Pro;no sconto;P
+eCommerce Optional;EC-CAR;Caricamento 20 prodotti;490.0;;;una tantum;incompatibile con sigle APPAME;no sconto;O
+eCommerce Optional;EC-eBay;Acquisto licenza plugin sincro eBay;329.0;150.0;23.0;RT ann/pluri;Compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;NP
+eCommerce Optional;EC-eBayM;Mantenimento licenza plugin sincro eBay;199.0;150.0;17.0;RT ann/pluri;Compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;NP
+eCommerce Optional;EC-eBayGes;Gestione sincro account eBayin;390.0;;;una tantum;Compatibile con EC-Glob, EC-Unica, EC-Pro. Max 2 stati attivabili per ogni sigla;no sconto;P
+eCommerce Optional;EC-Farma;sincro con Farmadati;450.0;;;una tantum;Compatibile con EC-Glob, EC-Linica, EC-Pro;no sconto;P
+eCommerce Optional;EC-FShipS;Plugin per spedizione gratuita pers.le Set up;90.0;;;una tantum;In abbinamento a EC-Fship. incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-Fship;Plugin per spedizione gratuita pers.le;70.0;20.0;4.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-FShipM;mantenimento plugin per spedizione gratuita pers.le;20.0;20.0;2.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-FORM;Formazione Piattaforma Operatore;190.0;;;una tantum;max 2 ore formazione tramite operatore in webinar o telefono, incompatibile con sigle APP4ME;no sconto;O
+eCommerce Optional;EC-FPROD;Fotografo 20 prodotti;330.0;;;una tantum;Servizio fotografico 20 prodotti. Incompatibile con sigle App4ME;no sconto;O
+eCommerce Optional;EC-G-Shop;Plugin Google Shopping;70.0;20.0;4.0;RT ann/pluri;incompatibile con sigle App ME;no sconto;NP
+eCommerce Optional;EC-G-ShopM;Plugin Google Shopping mantenimento;20.0;20.0;2.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-G-ShopG;Plugin Google Shopping attivazione;90.0;;;una tantum;Da abbinare a EC-Gshop. Incompatibile con sigle AppAME;no sconto;P
+eCommerce Optional;EC-GlobD;template tema Deluxe;1000.0;;;una tantum;inclusa in EC-Unica, compatibile con EC-Pro;no sconto;P
+eCommerce Optional;EC-GLOBR;Restyling su template previsti per i global;700.0;;;una tantum;compatibile con ECGLOIL ECGLOB-M;no sconto;P
+eCommerce Optional;EC-MSO;Pre attivazione abb. Magic Store One;0.0;;;una tantum;compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;C
+eCommerce Optional;EC-MSP;Pre attivazione abb. Magic Store-Prime;0.0;;;una tantum;compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;C
+eCommerce Optional;EC-MSB;Pre attivazione abb. Magic Store Business;0.0;;;una tantum;compatibile con EC-Glob, EC-Unica, EC-Pro;no sconto;C
+eCommerce Optional;EC-PayKla;Klarna plugin set-up;50.0;;;una tantum;incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-Plug;eCommerce licenza plugin;prev;prev;prev;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugM;eCommerce licenza plugin mantenimento;prev;prev;prev;RT ann/pluri;mantenimento di plugin di terze parti per conto del cliente incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugSET;eCommerce plugin set up;prev;;;una tantum;incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-PlugGIFT;Plugin gift card;64.0;24.0;5.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugGIFTM;Plugin gift card mantenimento;24.0;24.0;2.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugGIFTSET;Plugin gift card set-up;90.0;;;una tantum;incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-PlugAC;Azioni massive avanzate licenza;98.0;28.0;6.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugACM;Azioni massive avanzate licenza mantenimento;28.0;28.0;3.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugACSET;Azioni massive avanzate set up;90.0;;;una tantum;Incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-PlugAMM;Plugin App Amministrazione;98.0;98.0;9.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugAMMM;Plugin App Amministrazione mantenimento;98.0;98.0;9.0;RT ann/pluti;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugAMMSET;Plugin App Amministrazione Set Up;90.0;;;una tantum;incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-PlugOM;Plug in Omnibus.;70.0;70.0;7.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugOMM;Plugin omnibus mantenimento;70.0;70.0;7.0;RTann/pluri;Incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-PlugOMSET;Plugin omnibus set-up;50.0;;;una tantum;incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-PROR;ECommerce -Custom Restyling;prev.;prev;prev;una tantum;compatibile con EC-PRO, ECPRO-M;no sconto;P
+eCommerce Optional;EC-RED;E-Commerce Redirect;490.0;;;una tantum;Gestione tecnica dei redirect URL-incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-SETSPED;Settaggio spese di spedizione;390.0;;;una tantum;Inclusa con EC-GLOB Incompatibile con sigle APP4ME;no sconto;P
+eCommerce Optional;EC-ShipSet;Plugin Spedizioni Set-Up;90.0;;;una tantum;Incompatibile con sigle App4ME;no sconto;P
+eCommerce Optional;EC-Ship;Plugin Spedizioni;125.0;72.0;9.0;RT ann/pluri;incompatibile con sigle App4ME;no sconto;NP
+eCommerce Optional;EC-ShipM;Plugin Spedizioni mantenimento;72.0;72.0;7.0;RT ann/pluri;incompatibile con sigle App4ME;No sconto;NP
+eCommerce Optional;EC-Sincro;Sincro con gestionale;prev;;;una tantum;compatibile con EC-Pro, EC-Unica, EC-Glob;no sconto;P
+eCommerce Optional;EC-SincroM;Sincro con gestionale mantenimento;prev.;;;una tantum;mantenimento aggancio gestionale aziendale. compatibile con EC-Pro, EC-Unica, EC-Glob;no sconto;P
+eCommerce Optional;EC-Soc;Licenza plugin sincro Social (FB e IG);80.0;80.0;8.0;RT ann/pluri;Acquisto licenza Incompatibile con App4Me, Inclusa con EC-Glob;no sconto;NP
+eCommerce Optional;EC-SocM;licenza plugin sincro Social (FB IG) manten.to;80.0;80.0;8.0;RT ann/pluri;Incompatibile con App4Me. Inclusa con EC-GlobM;no sconto;NP
+eCommerce Optional;EC-SocSet;Settaggio e implementazione plugin sincro;90.0;;;una tantum;Incompatibile con App4Me;no sconto;P
+eCommerce Optional;EC-Speed;Modulo cache speed sito (turbo) set-up;90.0;;;una tantum;Incompatibile con App4Me;no sconto;P
+eCommerce Optional;EC-TP;Attivazione Trovaprezzi;90.0;;;una tantum;Incompatibile con sigle APPAME;no sconto;P
+eCommerce Optional;EC-Trad;Traduzione in lingua;prev.;prev.;prev.;RT ann/pluri;Incompatibile con sigle APP4ME;no sconto;P
+eCommerce Optional;EC-M-TOP;mantenimento TOP per ecommence Global e Unica;400.0;400.0;38.0;ann/pluri/t;Servizio hosting con risorse dedicate;no sconto;P
+eCommerce Optional;MD-ASS3;Assistenza Mailbox e Domini (3 ore/anno);250.0;;;una tantum;Le ore di assistenza decadono dopo 12 mesi dalla data firma comm.ne;no sconto;C
+eCommerce Optional;MD-ASS5;Assistenza Mailbox e Domini (5 ore/anno);400.0;;;una tantum;Le ore di assistenza decadono dopo 12 mesi dalla data firma comm.ne;no sconto;C
+eCommerce Optional;MOD 1 (N);Interventi per modifiche e aggiornamenti (1 ora);90.0;;;una tantum;Gli interventi MOD decadono dopo 12 mesi dalla data firma comm.ne;no sconto;O
+eCommerce Optional;MOD 2 (N);Interventi per modifiche e aggiornamenti (2 ore);170.0;;;una tantum;Gli interventi MOD decadono dopo 12 mesi dalla data firma comm.ne;no sconto;O
+eCommerce Optional;OPTPRO;Optional customizzato;prev;prev.;prev.;ann/plurirt/;compatibile con le sigle principali Sil4Business, eCommerce, Sil2Site, Immobiliare, RDV;no sconto;P
+eCommerce Optional;PEC;Attivaz.casella di posta elettronica certificata;30.0;30.0;3.0;RT ann/pluri;Attivazione casella di posta elettronica certificata;no sconto;P
+eCommerce Optional;PEC-M;Mantenimito casella posta elettronica certificata;30.0;30.0;3.0;RT ann/pluri;Mantenimento casella di posta elettronica certificata;no sconto;P
+eCommerce Optional;PlgTrad;Plugin per traduzione automatica;390.0;0.0;19.0;RT ann/pluri;Incompatibile con App4Me.;no sconto;P
+eCommerce Optional;PopUp;Popup per siti e ecommerce;190.0;0.0;9.0;RT ann/pluri;Installaz plugin per PopUp e realizzaz, creatività. Incompatibile con App Me;no sconto;P
+eCommerce Optional;SEC;Testi seo per pagine di categoria;450.0;0.0;22.0;ann/pluri/rt;nr. 10 testi incompatibile con App4Me;no sconto;P
+eCommerce Optional;SOC-SHOP;Creazione shop FB IG;290.0;;;una tantum;Incompatibile con sigle APP4ME;no sconto;P
+Google Business Profile;GBP;Scheda Google Business Profile;211.0;211.0;;ann/pluri;Lavorazione scheda (rivendicazione/richiamo, allestimento);max 10%;P
+Google Business Profile;GBPM;Scheda Google Business Profile Mantenim.;211.0;211.0;;ann/pluri;Mantenimento scheda, monitoraggio e invio statistiche;max 10%;P
+Google Business Profile;GBPR;Scheda Google Business Profile Restyling;211.0;211.0;;ann/pluri;Revisione contenuti della scheda, monitoraggio e invio statistiche;max 10%;P
+Google Business Profile;GBPP;Scheda Google Business Profile Plus;878.0;878.0;;ann/pluri;Lavorazione scheda, inserimento prodotti, Intervento SEO (consulenza manager, kw e testi);max 10%;P
+Google Business Profile;GBPPM;Scheda Google Business Profile Plus Mantenim.;878.0;878.0;;ann/pluri;Mantenimento scheda, monitoraggio e invio statistiche;max 10%;P
+Google Business Profile;GBPPR;Scheda Google Business Profile Plus Restyling;878.0;878.0;;ann/pluri;Revisione contenuti scheda, monitoraggio e invio statistiche;max 10%;P
+Google Business Profile;GBPAdv;Scheda Google Business Profile Advanced;3455.0;3455.0;;ann/pluri;Lavoraz, scheda, inserim. prodotti, SEO (kw, testi, mini-sito, post), monitoraggio, kit in-store, voucher;max 15%;P
+Google Business Profile;GBPAdvM;Scheda Google Business Profile Advanced Mantenim;3455.0;3455.0;;ann/pluri;Mantenimento scheda GBP, monitoraggio e invio statistiche;max 15%;P
+Google Business Profile;GBPAdvR;Scheda Google Business Profile Advanced Restyling;3455.0;3455.0;;ann/pluri;Revisione contenuti scheda, monitoraggio e invio statistiche;max 15%;P
+Google Business Profile;GBPPrm;Scheda Google Business Profile Premium;4990.0;4990.0;;ann/pluri;Lavoraz, scheda, inserim, prodotti, SEO (kw, testi, mini-sito, post), monitoraggio, kit in-store, voucher, Instatrust;max 15%;P
+Google Business Profile;GBPPrmM;Scheda Google Business Profile Premium Mantenim.;4990.0;4990.0;;ann/pluri;Mantenimento scheda GBP, monitoraggio e invio statistiche;max 15%;P
+Google Business Profile;GBPPrmR;Scheda Google Business Profile Premium Restyling;4990.0;4990.0;;ann/pluri;Revisione contenuti scheda, monitoraggio e invio statistiche;max 15%;P
+Google Business Profile;GBPC;Google Business Profile custom;prev.;prev;;ann/pluri;progetto customizzato;no sconto;P
+Google Business Profile;GBPRed1;Post Redazionale custom nr 1/mese;670.0;670.0;;ann/pluri;sigla secondaria GBP nr 1 post redazionale/mese;10%;P
+Google Business Profile;GBPRed1R;Post Red.le custom nr 1/mese Re-posted;670.0;670.0;;ann/pluri;(*) Sigla secondaria - Adeguamento e riproposizione di post red pubblicato in altro Social;50%;P
+Google Business Profile;GBPRed2;Post Redazionale custom nr 2/mese;1150.0;1150.0;;ann/pluri;sigla secondaria GBP-nr.2 post redazionali/mese;10%;P
+Google Business Profile;GBPRed2R;Post Red le custom nr 2/mese Re-posted;1150.0;1150.0;;ann/pluri;(*) Sigla secondaria - Adeguamento e riproposizione di post red pubblicato in altro Social;50%;P
+Google Business Profile;GBPRed3;Post Redazionale custom nr 3/mese;1690.0;1690.0;;ann/pluri;sigla secondaria GBP-nr.3 post redazionali/mese;10%;P
+Google Business Profile;GBPRed3R;Post Red le custom nr 3/mese Re-posted;1690.0;1690.0;;ann/pluri;(*) Sigla secondaria - Adeguamento e riproposizione di post red pubblicato in altro Social;50%;P
+Google Business Profile;GBPRed4;Post Redazionale custom nr 4/mese;2150.0;2150.0;;ann/pluri;sigla secondaria GBP-nr 4 post redazionali/mese;10%;P
+Google Business Profile;GBPRed4R;Post Red.le custom nr 4/mese Re-posted;2150.0;2150.0;;ann/pluri;(*) Sigla secondaria - Adeguamento e riproposizione di post red pubblicato in altro Social;50%;P
+Google Business Profile;GBPRedC;Post Redazionale custom;prev;prev;;ann/pluri;progetto customizzato;no sconto;P
+Google Business Profile;GBV;Google Business View;490.0;;;ann/pluri;Tour virtuale, fino a 10 pano. Vendibile solo se il cliente ha già o acquista una GMB;no sconto;P
+Google Business Profile;GBV+;Google Business View Plus;390.0;;;ann/pluri;Sigla secondaria GBV-ulteriori 10 pano per la realizzazione del tour virtuale;no sconto;P
+Google Business Profile;GBV360;Google Business View Foto 360;390.0;;;ann/pluri;Max 4 fotosfere 5 foto statiche. GMB non inclusa;no sconto;P
+Google Business Profile;GBVC;Google Business View custom;prev;;;ann/pluri;progetto customizzato;no sconto;P
+Alibaba-SiExport;ALI-B;Alibaba Membership Base;2499.0;;;annuale;Attivazione account Alibaba, 10 prodotti in evidenza-Pagamento alla firma (no provvigione);no sconto;NP
+Alibaba-SiExport;EX-E;SiExport Easy;;;149.0;annuale;Attivaz account, caricamento 10 prodotti, 3 mesi formazione;no sconto;P
+Alibaba-SiExport;EX-E2;SiExport Easy rinnovo;;;99.0;annuale;Rinnovo SiExport Easy;no sconto;P
+Alibaba-SiExport;EX-S;SiExport Start;;;349.0;annuale;Ins. 50 prod., formazione, serv. fotografico, 1 camp. adv/mese, SEO int 1 Stato-5 prod. vetrina;no sconto;P
+Alibaba-SiExport;EX-S2;SiExport Start rinnovo;;;199.0;annuale;Rinnovo SiExport Start;no sconto;P
+Alibaba-SiExport;EX-P;SiExport Premium;;;699.0;annuale;Ins. 80 prod, formazione, serv, fotografico, 2 camp. adv/mese, SEO int 1 Stato-10 prod vetrina;no sconto;P
+Alibaba-SiExport;EX-P2;SiExport Premium rinnovo;;;299.0;annuale;Rinnovo SiExport Premium;no sconto;P
+Alibaba-SiExport;EX-T;SiExport Top;;;899.0;annuale;Ins. 150 prod, formazione, serv. fotografico, 3 camp. adv/mese, SEO Int 2 Stati-5 prod vetrina/Stato;no sconto;P
+Alibaba-SiExport;EX-T2;SiExport Top rinnovo;;;399.0;annuale;Rinnovo SiExport Top;no sconto;P
+Alibaba-SiExport;EX-ASS;3 ore di assistenza e formazione;490.0;;;una tantum;Pagamento alla firma formazione con con Account;no sconto;O
+Alibaba-SiExport;EX-ADV;Adv su Alibaba (30 giorni);800.0;;;una tantum;Sigla secondaria include quota gestione € 300-Pagamento alla firma;no sconto;C
+Alibaba-SiExport;EX-FOTO;Servizio fotografico professionale;790.0;;;una tantum;Pagamento alla firma-Sigla secondaria Servizio fotografico presso l'azienda;no sconto;P
+Alibaba-SiExport;EX-PROD;30 Prodotti aggiuntivi;390.0;;;una tantum;Pagam alla firma-Sigla secondaria Caricam, prodotti con descriz etraduz. su vetrina Alibaba;no sconto;P
+Alibaba-SiExport;EX-VIDEO;Video professionale con speaker;1590.0;;;una tantum;Pagamento alla firma Sigla secondaria Video story in lingua con riprese in loca;no sconto;P
+Siti Web;SI2A-PM;Si2Site Atom Produzione Mantenimento;945.0;290.0;59.0;ann/plurirt/;Realizzaz e mant to sito CMS. HP 1 Content Page Gallery Page Contact Page;max 10%;P
+Siti Web;SI2A-M;Si2Site Atom Mantenimento;290.0;290.0;28.0;ann/plurirt/;Mantenimento sito CMS Atom.;no sconto;P
+Siti Web;SI2RE-PM;Si2Site Ready Produzione + Mantenimento;1545.0;390.0;93.0;ann/plurirt/;Realizzaz. e mant to sito CMS. HP +4 Content Page Gallery Blog Page + Contact Page;max 10%;P
+Siti Web;SI2RE-M;Si2Site Ready Mantenimento;390.0;390.0;37.0;ann/plurirt/;Mantenimento sito CMS Ready;no sconto;P
+Siti Web;SI2S-PM;Si2Site Super Produzione Mantenimento;2150.0;490.0;127.0;ann/plurirt/;Realizz. e mant.to sito CMS.HP +7 Content Page+ Gallery Blog Page Catalogue Page Contact Page;max 10%;P
+Siti Web;SI2S-M;Si2Site Super Mantenimento;490.0;490.0;47.0;ann/plurirt/;Mantenimento sito CMS Super.;no sconto;P
+Siti Web;SI2VN-PM;Si2Site Vertical New Produzione + Mantenimento;2350.0;590.0;141.0;ann/pluri/rt;Realizzazione e mant to sito WP-fino a 10 pag contatti;max 10%;P
+Siti Web;SI2VN-M;Si2Site Vertical New Mantenimento;590.0;590.0;57.0;ann/pluri/rt;Mantenimento sito WP-fino a 10 pag contatti;no sconto;P
+Siti Web;SI2V-PC;Si2Site Vertical Produzione Cessione;2850.0;;;annuale;Pagam. max 3 rate. Realizz e cessione sito fino a 10 pag contatti NO CPP e CPP-SET;no sconto;P
+Siti Web;SI2PRO-PM;Si2Site Professional Produzione Mantenim.;prev;prev.;prev;ann/pluri/rt;Realizzazione e mant to sito custom;no sconto;P
+Siti Web;SI2PRO-M;Si2Site Professional Mantenimento;prev;prev;prev;ann/pluri/rt;Mantenimento sito custom.;no sconto;P
+Siti Web;SI2PRO-PC;Si2Site Professional Produzione + Cessione;prev;;;annuale;Pagam, max 3 rate. Realizze cessione sito custom. NO CPP e CPP-SET;no sconto;P
+Siti Web;SI2E-M;Si2Site Essential Mantenimento;199.0;199.0;19.0;ann/plurirt/;Mantenimento sito vecchio CMS 1 pag contatti;no sconto;P
+Siti Web;SI2R-M;Si2Site Regular Mantenimento;229.0;229.0;22.0;ann/plurirt/;Mantenimento sito vecchio CMS -fino a 5 pag contatti;no sconto;P
+Siti Web;SI2NL-M;Si2Site No Limits Mantenimento;249.0;249.0;24.0;ann/plurirt/;Mantenimento sito vecchio CMS-fino a 7 pag. contatti;no sconto;P
+Siti Web;SI4N-M;Si4Name Mantenimento;239.0;239.0;23.0;ann/plurirt/;Mantenimento sito WP onepage (3 sez.).;no sconto;P
+Siti Web;SI2V-M;Si2Site Vertical Mantenimento;299.0;299.0;29.0;ann/plurirt/;Mantenimento sito WP-fino a 10 pag contatti;no sconto;P
+Siti Web;SI2VC-M;Si2Site Vertical Clever Mantenimento;269.0;269.0;26.0;ann/pluri/rt;Mantenimento sito WP-fino a 5 pag+contatti;no sconto;P
+Siti Web;SI2VS-M;Si2Site Video Site Mantenimento;299.0;299.0;29.0;ann/plurirt/;Mantenimento videosito WP fino a 10 pag+contatti;no sconto;P
+Siti Web;SI2VIMM-M;Si2Site Immobiliari Vertical Mantenimento;649.0;649.0;62.0;ann/pluri/rt;Mantenimento sito CMS fino a S pag contatti (include gest. Agim Light);no sconto;P
+Siti Web;SI2IMM-M;Si2Site Immobiliari Custom Mantenimento;1099.0;1099.0;105.0;ann/pluri/rt;Mantenimento sito custom (include gestionale Agim Professional);no sconto;P
+Siti Web;SI2BIMM-M;Si2Site Immobiliari Business Mantenimento;399.0;399.0;38.0;ann/plurirt/;Mantenimento sito custom no gestionale;no sconto;P
+Siti Web;RDVR-M;Si2Site Ricordi di Vita Regular Mantenimento;1019.0;1019.0;98.0;ann/pluri/rt;Gestionale RdV, mantenimento sito CMS e Scheda Agenzia;max 10%;P
+Siti Web;RDVV-M;Si2Site Ricordi di Vita Vertical Mantenimento;1089.0;1089.0;104.0;ann/pluri/rt;Gestionale RdV, mantenimento sito WP e Scheda Agenzia;max 10%;P
+Siti Web;SI2L;Si2Land-landing page;250.0;250.0;24.0;RT ann/pluri;Realizzazione landing page CMS-solo in abbinamento a campagne adv;max 20%;P
+Siti Web;SI2L12;Si2Land landing page revisione;720.0;720.0;69.0;RT ann/pluri;Realizzazione landing page CMS+2 revisioni (1 ogni quadrimestre);max 20%;P
+Siti Web;SI2LP;Si2Land Plus;550.0;550.0;53.0;RT ann/pluri;Realizzazione landing page su piattaforma Wordpress;max 20%;P
+Siti Web;QRC;QR Code dinamico;90.0;0.0;4.0;ann/pluri/rt;In omaggio con l'acquisto di BGL, VOLE ROLL;max 10%;P
+Ricordi di Vita;RDV-INT1;Ricordi di Vita Social-Post Intervista;190.0;;;annuale;articolo giornalistico-pubblicazione su RDV Magazine sigla secondaria per RDVSAP;no sconto;P
+Ricordi di Vita;RDV-NEC10;Campagna Social Adv 10 post;250.0;;;annuale;Adv su 10 post necrologi sigla secondaria per RDVSAP;no sconto;C
+Ricordi di Vita;RDV-NEC50;Campagna Social Adv 50 post;1200.0;;;annuale;Adv su 50 post necrologi sigla secondaria per RDVSAP;no sconto;C
+Ricordi di Vita;RDVSAP;Scheda Agenzia Funebre Plus e Gestionale RDV;790.0;790.0;76.0;ann/pluri/rt;Gest. RdV, compatibile con Sil2Site. Include Scheda Agenzia RdV;no sconto;P
+Ricordi di Vita;RDVSAPM;Scheda Agenzia Funebre Plus Mantenimento;790.0;790.0;76.0;ann/pluri/rt;Gest. RdV, compatibile con S12Site. Include mant.to Scheda Agenzia RdV;no sconto;P
+Ricordi di Vita;RDV-TUT;Ricordi di Vita Formazione Gestionale;190.0;;;annuale;Tutoraggio e Formazione Gestionale (max 2 h/anno);no sconto;O
+Ricordi di Vita;RdVBanMag1;Ricordi di Vita banner magazine 1;150.0;150.0;;mensile;Dimensioni 533x300px desktop + 360x300px mobile;no sconto;P
+Ricordi di Vita;RdVBanMag2;Ricordi di Vita banner magazine 2;100.0;100.0;;mensile;Dimensioni 533x300px desktop360x300px mobile;no sconto;P
+Ricordi di Vita;RdVBanMag3;Ricordi di Vita banner magazine 3;100.0;100.0;;mensile;Dimensioni300x600px desktop +360x300px mobile;no sconto;P
+Ricordi di Vita;RdVBanHP1;Ricordi di vita banner home page 1;200.0;200.0;;mensile;Dimensioni 970x25 px desktop + 360x300px mobile;no sconto;P
+Ricordi di Vita;RdVBanHP2;Ricordi di vita banner home page 2;150.0;150.0;;mensile;Dimensioni 970x25 px desktop +360x300px mobile;no sconto;P
+Ricordi di Vita;RdVBanHP3;Ricordi di vita banner home page 3;100.0;100.0;;mensile;Dimensioni 970x25 px desktop + 360x300px mobile;no sconto;P
+Ricordi di Vita;RdVBanNec1;Ricordi di vita banner Necrologi 1;250.0;250.0;;mensile;Dimensioni 970x250px desktop 360x300 px mobile;no sconto;P
+Ricordi di Vita;RdVBanNec2;Ricordi di vita banner Necrologi 2;200.0;200.0;;mensile;Dimensioni 970x250px desktop +360x300 px mobile;no sconto;P
+Siti Web Optional;DOM+ (N);Dominio aggiuntivo;40.0;40.0;4.0;ann/plurirt/;Dominio aggiuntivo (con eventuale re-direct al dominio principale);no sconto;P
+Siti Web Optional;DOM+M (N);Dominio aggiuntivo mantenimento;40.0;40.0;4.0;ann/plurirt/;Mantenimento dominio aggiuntivo (con eventuale re-direct al dominio principale);no sconto;P
+Siti Web Optional;DOMR;Dominio ripristino;100.0;;;una tantum;Ripristino dominio;no sconto;P
+Siti Web Optional;A-MAIL1(N);Apertura nr 1 mailbox fino a 1 Gb;20.0;20.0;2.0;ann/plurirt/;Mailbox non espandibile. Nr. 1 casella inclusa con ogni sizsitee, ecommerce e sizland;no sconto;P
+Siti Web Optional;A-MAIL1-M(N);Mantenimento nr 1 mailbox fino a 1 Gb;20.0;20.0;2.0;ann/pluri/rt;Mantenimento mailbox fino 1 gb. Mantenimento nr. 1 mailbox incluso con sizsite.;no sconto;P
+Siti Web Optional;A-MAILS(N);Apertura mailbox espandibile fino a 5 Gb;30.0;30.0;3.0;ann/plurirt/;Attivazione mailbox e invio guide di configurazione;no sconto;P
+Siti Web Optional;A-MAILS-M(N);Mantenimento mailbox espandibile fino a 5 Gb;30.0;30.0;3.0;ann/plurirt/;Mantenimento mailbox fino 5 gb;no sconto;P
+Siti Web Optional;A-MAIL50(N);Apertura mailbox espandibile fino a 50 Gb;50.0;50.0;5.0;ann/plurirt/;Attivazione mailbox e invio guide di configurazione;no sconto;P
+Siti Web Optional;A-MAIL-50M(N);Mantenimento mailbox espandibile fino a 50 Gb;50.0;50.0;5.0;ann/plurirt/;Mantenimento mailbox fino a 50 Gb;no sconto;P
+Siti Web Optional;PEC;Apertura nr 1 casella Posta Elettronica Certificata;60.0;60.0;6.0;ann/plurirt/;Attivazione casella di posta elettronica certificata;no sconto;P
+Siti Web Optional;PEC-M;Mantto nr 1 casella Posta Elettronica Certificata;60.0;60.0;6.0;ann/plurirt/;Mantenimento casella di posta elettronica certificata;no sconto;P
+Siti Web Optional;MD-ASS3;Assistenza domini e mailbox- 3 ore;250.0;;;una tantum;3 ore supporto Operatore per assistenza su mailbox e cambio provider IN;no sconto;P
+Siti Web Optional;MD-ASS5;Assistenza domini e mailbox-5 ore;400.0;;;una tantum;5 ore supporto Operatore per assistenza su mailbox e cambio provider IN;no sconto;P
+Siti Web Optional;MOD1 (N);Modifiche 1 ora;90.0;;;una tantum;1 ora modifiche a siti, eCommerce, Schede Azienda, Adwords, Landing Page, GMB;no sconto;P
+Siti Web Optional;MOD2 (N);Modifiche 2 ore;170.0;;;una tantum;2 ore modifiche a siti, eCommerce, Schede Azienda, Adwords, Landing Page, GMB;no sconto;P
+Siti Web Optional;MOD5 (N);Modifiche 5 ore;400.0;;;una tantum;5 ore modifiche a siti, eCommerce, Schede Azienda, Adwords, Landing PageGMB,;no sconto;P
+Siti Web Optional;CPP;Cookie Solution e Generatore Privacy e Cookie Policy;27.0;27.0;3.0;ann/plurirt/;"Abbinare obbligatoriam. a CPP-SET, Inclusa in sigle sizsite -PM e-M. No persigle """"PC"""" eC";no sconto;NP
+Siti Web Optional;CPP-SET;CPP Implementazione nel sito;130.0;;;una tantum;"Obbligatoria in abbinamento a CPP Inclusa in siglesi2site-PM. No per sigle """"PC"""" e C";no sconto;P
+Siti Web Optional;CPP-TRAD;CPP licenza agg va lingua straniera;27.0;27.0;3.0;ann/plurirt/;"Licenza CPP aggiuntiva. Abbinare a CPP+CPP-SET-CPP-TSET escluse sigle """"PC"""" e""""C""""";no sconto;NP
+Siti Web Optional;CPP-TSET;CPP licenza agg.va implementazione nel sito;70.0;;;una tantum;"Setup Jicenza CPP aggiuntiva. Abbinare a CPP+CPP-SET+CPP-TRAD. escluse sigle""""-PC""""e""""-C""""";no sconto;P
+Siti Web Optional;SI2A-R;Si2Site Atom Restyling;445.0;;;una tantum;Restyling grafico/contenutistico sito compatibile con S12A-PMe-M;no sconto;P
+Siti Web Optional;SI2RE-R;Si2Site Ready Restyling;745.0;;;una tantum;Restyling grafico/contenutistico del sito compatibile con Si2RE-PM e-M;no sconto;P
+Siti Web Optional;SI2S-R;Si2Site Super Restyling;1095.0;;;una tantum;Restyling grafico/contenutistico del sito compatibile con 5125-PMe-M;no sconto;P
+Siti Web Optional;SI2V-R;Si2Site Vertical Restyling;1195.0;;;una tantum;Restyling grafico/contenutistico del sito compatibile con Si2VN-PM, SI2VN-Me SiZV-M;no sconto;P
+Siti Web Optional;SI2V-C;Si2Site Vertical Cessione.;830.0;;;una tantum;Cessione sito. Compatibile con Si2V-Me Si2VN-M. No CPP e CPP-SET-Pagam, max 3 rate.;no sconto;P
+Siti Web Optional;SI2PRO-R;Si2Site Professional Restyling;prev.;;;una tantum;Restyling grafico/contenutistico del sito compatibile con SIZPRO-PM-M;no sconto;P
+Siti Web Optional;SI2PRO-C;Si2Site Professional Cessione;prev.;;;una tantum;Cessione sito compatibile con sigle compatibile con Si 2PRO-PM e-M Pagam, max 3 rate.;no sconto;P
+Siti Web Optional;CPA (N);Content Page Aggiuntiva;190.0;0.0;9.0;ann/plurirt/;N. 1 pagina di contenuti aggiuntiva. Include lo sviluppo di testi originali;no sconto;P
+Siti Web Optional;ADWN-E (n);Area Download - Espansione;220.0;0.0;11.0;ann/pluri/rt;Espansione spazio Area download (1 Gigabyte);no sconto;P
+Siti Web Optional;ARIS-P (n);Area Riservata;220.0;0.0;11.0;ann/plurirt/;Area riservata del sito 1 GB-disponibile solo per siti Vertical e Custom;no sconto;P
+Siti Web Optional;CATP200 (N);Predisposizione Catalogue Page (max 200 items);390.0;0.0;19.0;ann/plurirt/;Incluso in Sil2Site Super;no sconto;P
+Siti Web Optional;CIC (N);Caricamento 20 Items su Catalogo;390.0;;;una tantum;Caricamento a cura operatore di items su Catalogo;no sconto;O
+Siti Web Optional;CIG (N);Espansione e caricamento 20 items su Gallery;290.0;;;una tantum;Espansione Gallery e caricamento items a cura operatore;no sconto;O
+Siti Web Optional;BPP;Apertura Blog Page;190.0;0.0;9.0;ann/plurirt/;Predisposizione e attivazione sezione Blog-sigla inclusa in Ready e Super;no sconto;P
+Siti Web Optional;DCSet (n);Duplicazione sito CMS in lingua (per lingua);290.0;0.0;14.0;ann/plurirt/;Duplicazione del sito in altra lingua e traduzione automatica-Per tutte le sigle CMS;no sconto;P
+Siti Web Optional;DVSet (n);Duplicazione sito Vertical in lingua (per lingua);490.0;0.0;23.0;ann/plurirt/;Traduzione del sito in altra lingua Solo per Vertical e Custom. Incompatibile con PigTrad;no sconto;P
+Siti Web Optional;TradPag (n);Traduzione in lingua (prezzo per pagina);90.0;;;una tantum;Traduzione contenuti a cura di Operatore nelle lingue disponibili;no sconto;O
+Siti Web Optional;PlgTrad;Plug in per traduzioni Sito Vertical;390.0;0.0;19.0;ann/plurirt/;Plugin per traduzione automatica sito Solo per siti Vertical e Custom non comp. con DVSet;no sconto;P
+Siti Web Optional;PopUp;Popup per siti web e siti ecommerce;190.0;0.0;9.0;ann/pluri/rt;Disponibile per siti WP, Custom ed eCommerce-Realizzaz. grafica e installaz. PopUp;no sconto;P
+Siti Web Optional;SI2-FORM;Formazione Piattaforma Operatore;190.0;;;una tantum;Formazione con operatore in webinar o tel su utilizzo backoffice sito-max 2 ore;no sconto;O
+Siti Web Optional;OPTPRO;Optional customizzato;prev.;prev.;prev.;ann/plurirt/;Solo per siti Vertical e Custom;no sconto;P
+Siti Web Optional;Si2Plug;Si2Site plugin;prev.;prev.;prev.;ann/plurirt/;Acquisto Plugin per funzionalità aggiuntive-Solo per siti Vertical e Custom;no sconto;NP
+Siti Web Optional;Si2PlugM;Si2Site plugin mantenimento;prev.;prev.;prev.;ann/plurirt/;Mantenimento Plugin per funzionalità aggiuntive-Solo per siti Vertical e Custom;no sconto;NP
+Siti Web Optional;SI2PlugSET;Si2Site plugin set up;prev;;;una tantum;Setup e installaz. Plugin per funzionalità aggiuntive-Sola per siti Vertical e Custom;no sconto;P
+Siti Web Optional;SI4N-C;Si4Name Cessione;450.0;;;una tantum;Pagam, max 3 rate, Cessione sito. Compatibile con Si4N-Me SiZNBM. No CPP e CPP-SET;no sconto;P
+Siti Web Optional;SI2VC-C;Si2Site Vertical Clever Cessione;600.0;;;una tantum;Pagam, max 3 rate, Cessione sito. Compatibile con Si2VC-Me S12VCLM. No CPP e CPP-SET;no sconto;P
+Siti Web Optional;SI2VS-C;Si2Site Video Site Cessione;750.0;;;una tantum;Pagam. max 3 rate. Cessione sito. Compatibile con Si2VS-Me Si2VDSM. No CPP e CPP-SET;no sconto;P
+Siti Web Optional;AGIML;Gestionale Agim Light;420.0;420.0;40.0;ann/plurirt/;Gestionale Agim Light per Agenzie Immobiliari-compatibile con Sil2Site CMS e Custom;no sconto;C
+Siti Web Optional;AGIMP;Gestionale Agim Professional;740.0;740.0;71.0;ann/plurirt/;Gestionale Agim Professional per Ag. Immobiliari-compatibile con Sil2Site CMS e Custom;no sconto;C
+Visibilità web, AdV;SI4LMB;Campagna Lead Generation Meta Base;767.0;;;una tantum;Setup e gestione (1 mese) per investimenti in ADV fino a 1000€ mese;max 10%;P
+Visibilità web, AdV;SI4LMM;Campagna Lead Generation Meta Medium;933.0;;;una tantum;Setup e gestione (1 mese) per Investimenti in ADV da 1000€ a 2000€ mese;max 10%;P
+Visibilità web, AdV;SI4LML;Campagna Lead Generation Meta Large;1056.0;;;una tantum;Setup e gestione (1 mese) per investimenti in ADV superiori a 2000€ mese;max 10%;P
+Visibilità web, AdV;SI4LMP;Si4 Lead Meta prolungamento;544.0;544.0;;annuale;Sigla secondaria Campagna Lead Generation FB e IG prolungamento;max 10%;P
+Visibilità web, AdV;SI4LPRO;Si4 Lead Custom;prev;prev;prev.;contratto;Campagna lead generation custom;no sconto;P
+Visibilità web, AdV;SIN;Seo In Site;1390.0;1390.0;133.0;ann/pluri;Seo su Si2Site;max 10%;P
+Visibilità web, AdV;SMN;Seo Main;1390.0;1390.0;133.0;ann/pluri;Seo su sito esterno Uri parlante;max 10%;P
+Visibilità web, AdV;SKP(n);Seo Keyphrase aggiuntiva;300.0;300.0;29.0;ann/pluri;Frase chiave aggiuntiva (n= max8);max 15%;P
+Visibilità web, AdV;SLP(n);Seo Locality Plus;300.0;300.0;29.0;ann/pluri;Località aggiuntiva (n=max8);max 15%;P
+Visibilità web, AdV;SC;Seo Custom;prev.;prev.;;ann/pluri;Campagna seo customizzata;no sconto;P
+Visibilità web, AdV;SOP-O;Ottimizzazione Seo on page 5 pagine sito;629.0;;;una tantum;Compatibile con Si2Site CMS, Vertical e Custom Ottimizzaz. su sito Pagine Si o altro provider;max 10%;P
+Visibilità web, AdV;SOP-OPA;Ottimizzazione Seo on page pagine aggiuntive;159.0;;;una tantum;Sigla secondaria SEO-O. Integrazione attività su pagg. aggiuntive rispetto alle incluse;max 10%;P
+Visibilità web, AdV;SLink;Link building SEO professionale;999.0;999.0;;ann/pluri/rt;Necessari scheda GBP e sito del cliente linkato alla GBP (anche se non gestiti da noi);no sconto;O
+Visibilità web, AdV;SM5Com;"Seo Magnum ""Comune""";;;280.0;annuale RT;fino a 5 chiavi di ricerca associate a un Comune e relativa Provincia;max 10%;P
+Visibilità web, AdV;SM5Met;"Seo Magnum ""Città Metropolitana""";;;330.0;annuale RT;fino a 5 chiavi di ricerca associate a una Città Metropolitana e relativa Provincia;max 10%;P
+Visibilità web, AdV;SM5Reg;"Seo Magnum ""Regione""";;;390.0;annuale RT;fino a 5 chiavi di ricerca associate a una Regione e alle relative Province;max 10%;P
+Visibilità web, AdV;SP5Com;"Seo Performance ""Comune""";2640.0;2640.0;;annuale RT;fino a 5 chiavi di ricerca associate a un Comune e relativa Provincia;max 10%;P
+Visibilità web, AdV;SP5Met;"Seo Performance ""Città Metropolitana""";3140.0;3140.0;;annuale RT;fino a 5 chiavi di ricerca associate a una Città Metropolitana e relativa Provincia;max 10%;P
+Visibilità web, AdV;SP5Reg;"Seo Performance ""Regione""";3940.0;3940.0;;annuale RT;fino a 5 chiavi di ricerca associate a una Regione e alle relative Province;max 10%;P
+Visibilità web, AdV;SPKW;Seo Performance Keyword aggiuntiva;300.0;;;una tantum;Keyword associata a una localita. Compatibile con SPSCom, SP5Met, SPSReg;no sconto;P
+Visibilità web, AdV;BLR10P;Seo Blog 10 Articoli Redazionali;450.0;450.0;;annuale;Include editing e caricamento degli articoli nel sito web, se gestito da Pagine Si;no sconto;P
+Visibilità web, AdV;BLS10P;Seo Blog-10 Articoli Redazionali Copy SEO;990.0;990.0;;annuale;Include editing e caricamento degli articoli nel sito web, se gestito da Pagine Si;no sconto;P
+Visibilità web, AdV;BLS10L;Seo Blog-10 articoli redazionali Copy SEO in inglese;1090.0;1090.0;;annuale;Include editing e caricamento degli articoli nel sito web, se gestito da Pagine Si;no sconto;P
+Visibilità web, AdV;ADD;AD Domain;590.0;590.0;57.0;ann/pluri;geo-referenziato capoluogo provinciale;max 10%;P
+Visibilità web, AdV;AD-COM;AD Domain Comunale;390.0;390.0;37.0;ann/pluri;geo-referenziato comune non capoluogo;max 10%;P
+Visibilità web, AdV;AD-MET;AD Domain Metropolitano;790.0;790.0;76.0;ann/pluri;geo-referenziato comune metropolitano;max 10%;P
+Visibilità web, AdV;WDSA;Web Directory Scheda Azienda;400.0;400.0;38.0;ann/pluri;Include due schede attività (45 kw);max 15%;P
+Visibilità web, AdV;WDSAM;Scheda Azienda Mantenimento;400.0;400.0;38.0;ann/pluri;Include due schede attività (45 kw) mantenimento;max 15%;P
+Visibilità web, AdV;WDSAR;Scheda Azienda Restyling;400.0;400.0;38.0;ann/pluri;Include due schede attività (45 kw)-restyling;max 15%;P
+Visibilità web, AdV;WDSAL;Web Directory Scheda Azienda Light;280.0;280.0;;ann/pluri;Profilo e 15 kw. No schede attività aggiuntive.;max 15%;P
+Visibilità web, AdV;WDSALM;Scheda Azienda Light Mantenimento;280.0;280.0;;ann/pluri;Profilo e 15 kw. No schede attività aggiuntive.;max 15%;P
+Visibilità web, AdV;WDSALR;Scheda Azienda Light Restyling;280.0;280.0;;ann/pluri;Profilo e 15 kw. No schede attività aggiuntive.;max 15%;P
+Visibilità web, AdV;WDSAV;Web Directory Scheda Azienda Video;490.0;490.0;;ann/pluri;video nel header e mappa riposizionata. Include 2 schede attività (45 kw);max 15%;P
+Visibilità web, AdV;WDSAVM;Scheda Azienda Video Mantenimento;490.0;490.0;;ann/pluri;video nel header, mappa riposizionata, 2 schede attività (45 kw) mantenimento;max 15%;P
+Visibilità web, AdV;WDSAVR;Scheda Azienda Video Restyling;490.0;490.0;;ann/pluri;video nel header, mappa riposizionata, 2 schede attività (45 kw) restyling;max 15%;P
+Visibilità web, AdV;WDMS (n);Scheda Azienda Multi Sede (n. 1 sede);300.0;300.0;29.0;ann/pluri;per aziende con più sedi territoriali (min 2 sedi, 1 scheda WDMS per ogni sede);max 15%;P
+Visibilità web, AdV;WDMSM(n);Scheda Azienda Multi Sede Mantenim.;300.0;300.0;29.0;ann/pluri;Scheda Azienda per aziende con più sedi territoriali (min 2 sedi) mantenimento;max 15%;P
+Visibilità web, AdV;WDMSR(n);Scheda Azienda Multi Sede Restyling;300.0;300.0;29.0;ann/pluri;Scheda Azienda per aziende con più sedi territoriali (min 2 sedi)-restyling;max 15%;P
+Visibilità web, AdV;WDSAP (n);Scheda Attività Plus (aggiuntiva);150.0;150.0;14.0;ann/pluri;sigla secondaria scheda attività aggiuntiva (15 kw);max 15%;P
+Visibilità web, AdV;WDSAPM(n);Scheda Attività Plus Mantenimento;150.0;150.0;14.0;ann/pluri;sigla secondaria-scheda attività aggiuntiva (15 kw) mantenimento.;max 15%;P
+Visibilità web, AdV;WDSAPR(n);Scheda Attività Plus Restyling;150.0;150.0;14.0;ann/pluri;sigla secondaria scheda attività aggiuntiva (15 kw)-restyling;max 15%;P
+Visibilità web, AdV;WDFZ (n);Web Directory Fuori Zona;150.0;150.0;14.0;ann/pluri;sigla secondaria-Duplicazione Scheda Azienda su altri comuni, province, regioni;max 15%;P
+Visibilità web, AdV;WDFZM (n);Web Directory Fuori Zona Mantenimento;150.0;150.0;14.0;ann/pluri;sigla secondaria-Duplicazione Scheda Azienda su altri comuni, province, regioni;max 15%;P
+Visibilità web, AdV;WDFZR (n);Web Directory Fuori Zona Restyling;150.0;150.0;14.0;ann/pluri;sigla secondaria - Duplicazione Scheda Azienda su altri comuni, province, regioni;max 15%;P
+Visibilità web, AdV;WDSAC;Web Directory Scheda Azienda custom;prev;;;ann/pluri;progetto customizzato;no sconto;P
+Visibilità web, AdV;APP4YS;App4You Star;1490.0;1190.0;;RT ann/pluri;formazione, assistenza tecnica e caricamento 50 prodotti inclusi;max 15%;P
+Visibilità web, AdV;APP4YSM;App4You Star Mantenimento;1190.0;1190.0;;RT ann/pluri;*Sigla da utilizzare solo per commissioni a/s;max 15%;P
+Visibilità web, AdV;APP4YP;App4You Plus;1990.0;1490.0;;RT ann/pluri;layout grafico, features aggiuntive, formazione, assistenza ecaricam. 50 prodotti;max 15%;P
+Visibilità web, AdV;APP4YPM;App4You Plus Mantenimento;1490.0;1490.0;;RT ann/pluri;*Sigla da utilizzare solo per commissioni a/s;max 15%;P
+Visibilità web, AdV;APP4YPRO;App4You Prodotti aggiuntivi;390.0;;;una tantum;sigla secondaria caricamento 100 prodotti per conto del Cliente.;max 15%;O
+Visibilità web, AdV;APP4YPROF;App4You Prodotti professionisti;200.0;;;una tantum;sigla secondaria gestione account liberi professionisti. Costi abb. Apple inclusi;max 15%;P
+Visibilità web, AdV;SIADVMS;SiAdvertising Micro Set-Up;100.0;;;una tantum;Set Up servizio di consulenza, analisi e reportistica fino a 12 mesi;no sconti;P
+Visibilità web, AdV;SIADVMG;SiAdvertising Micro Consulenza e Gestione;;;150.0;mensile;Budget di massima, non incluso (gestito dal Cliente): € 5/giorno;no sconti;P
+Visibilità web, AdV;SIADVLS;SiAdvertising Locale Set-Up;200.0;;;una tantum;Set Up servizio di consulenza, analisi e reportistica fino a 12 mesi.;no sconti;P
+Visibilità web, AdV;SIADVLG;SiAdvertising Locale Consulenza e Gestione;;;250.0;mensile;Budget di massima, non incluso (gestito dal Cliente): € 10/giorno;no sconti;P
+Visibilità web, AdV;SIADVES;SiAdvertising eCommerce Set-Up;450.0;;;una tantum;Set Up servizio di consulenza, analisi e reportistica fino a 12 mesi.;no sconti;P
+Visibilità web, AdV;SIADVEG;SiAdvertising eCommerce Consulenza e Gestione;;;;tre mesi;Budget di massima, non incluso (gestito dal Cliente): € 30/giorno;no sconti;P
+Visibilità web, AdV;SIADVNS;SiAdvertising Nazionale Set-Up;550.0;;;una tantum;Set Up servizio di consulenza, analisi e reportistica fino a 12 mesi.;no sconti;P
+Visibilità web, AdV;SIADVNG;SiAdvertising Nazionale Consulenza e Gestione;;;650.0;mensile;Budget di massima, non incluso (gestito dal Cliente): € 30/giorno;no sconti;P
+Visibilità web, AdV;SIADVIS;SiAdvertising Internazionale Set-Up;700.0;;;una tantum;Set Up servizio di consulenza, analisi e reportistica fino a 12 mesi;no sconti;P
+Visibilità web, AdV;SIADVI G;SiAdvertising Internazionale Consulenza e Gestione;;;800.0;mensile;Budget di massima, non incluso (gestito dal Cliente): € 100/giorno;no sconti;P
+Visibilità web, AdV;ADW-SET;Setting campagna e acconto G Suite;200.0;200.0;;annuale;Obbligatoria per tutte le sigle principali;no sconti;C
+Visibilità web, AdV;ADW-E;Google AdWords Entry;450.0;450.0;;annuale;durata minima: 40 giorni. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-S;Google AdWords Standard;850.0;850.0;;annuale;durata minima: 60 giorni. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-P;Google AdWords Premium;1550.0;1550.0;;annuale;durata minima: 90 giorni. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-C;Google AdWords Custom;prev.;prev.;;annuale;offerta customizzata su preventivo;no sconti;C
+Visibilità web, AdV;ADW-R;Google AdWords Ricarica Search;400.0;400.0;;annuale;sigla secondaria-solo in abbinata. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-DB;Advertising Google Display;640.0;640.0;;annuale;durata minima: 30 giorni. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-RD;Google AdWords ricarica Display;400.0;400.0;;annuale;sigla secondaria-solo in abbinata. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-YT;Advertising YouTube;450.0;450.0;;annuale;durata minima: 30 giorni. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-YTE;Advertising YouTube Entry;200.0;200.0;;annuale;Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-YTB;Advertising YouTube Bumper ads;200.0;200.0;;annuale;Sponsorizzazione su video 6 sec. no skip. Quota traffico 60%;no sconti;C
+Visibilità web, AdV;ADW-RY;Google AdWords ricarica YouTube;400.0;400.0;;annuale;sigla secondaria solo in abbinata. Quota traffico 60%;no sconti;C
+Social & Reputation;SOC-ADV50;Social ADV 50€;50.0;;;una tantum;;no sconto;C
+Social & Reputation;SOC-SET;Social Set Up Facebook e Instagram;399.0;;;una tantum;Apertura e ottimizzazione pagina FB e profilo IG;no sconto;P
+Social & Reputation;SOC-BAS;Social Basic Facebook e Instagram;1320.0;;110.0;ann/plurirt/;1 post/mese per ogni canale-NO modifiche incluse-NO report;10%;P
+Social & Reputation;SOC-BAS6;Social Basic Facebook e Instagram 6 mesi;660.0;;110.0;semestrale;1 post/mese per ogni canale-NO modifiche incluse-NO report;10%;P
+Social & Reputation;SOC-START;Social Start-Facebook e Instagram;2256.0;;188.0;ann/pluri/rt;2 post/mese per ogni canale 2 modifiche/anno incluse report bimestrale;10%;P
+Social & Reputation;SOC-START6;Social Start Facebook e instagram 6 mesi;1128.0;;188.0;semestrale;2 post/mese per ogni canale 1 modifica/semestre inclusa report bimestrale;10%;P
+Social & Reputation;SOC-WEEK;Social Week Facebook e Instagram;3840.0;;320.0;ann/plurirt/;4 post/mese per ogni canale 1 modifica/mese inclusa report bimestrale;10%;P
+Social & Reputation;SOC-WEEK6;Social Week-Facebook e Instagram 6 mesi;1920.0;;320.0;semestrale;4 post/mese per ogni canale 1 modifica/mese inclusa report bimestrale;10%;P
+Social & Reputation;SOC-FULL;Social Full Facebook e Instagram;6540.0;;545.0;ann/plunrt/;8 post/mese per ogni canale-2 modifiche/mese incluse-report mensile;10%;P
+Social & Reputation;SOC-FULL6;Social Full Facebook e Instagram 6 mesi;3270.0;;545.0;semestrale;8 post/mese per ogni canale-2 modifiche/mese incluse report mensile;10%;P
+Social & Reputation;SOC-PRO;Social Custom;prev;prev.;prev.;contratto;gestione customizzata di un canale social;no sconto;P
+Social & Reputation;FB-SET;Facebook Set Up;299.0;;;una tantum;Apertura e ottimizzazione pagina FB;no sconto;P
+Social & Reputation;FB-BAS;Facebook Basic;924.0;;77.0;ann/plurirt/;1 post/mese-NO modifiche incluse NO report;10%;P
+Social & Reputation;FB-BAS6;Facebook Basic 6 mesi;462.0;;77.0;semestrale;1 post/mese-NO modifiche incluse-NO report;10%;P
+Social & Reputation;FB-START;Facebook Start;1440.0;;120.0;ann/plurirt/;2 post/mese-2 modifiche/anno incluse-report bimestrale;10%;P
+Social & Reputation;FB-START6;Facebook Start 6 mesi;720.0;;120.0;semestrale;2 post/mese-1 modifica/semestre inclusa report bimestrale;10%;P
+Social & Reputation;IG-SET;Instagram Set Up;299.0;;;una tantum;Apertura e ottimizzazione profilo IG;no sconto;P
+Social & Reputation;IG-BAS;Instagram Basic;924.0;;77.0;ann/plurirt/;1 post/mese-NO modifiche incluse-NO report;10%;P
+Social & Reputation;IG-BAS6;Instagram Basic 6 mesi;462.0;;77.0;semestrale;1 post/mese-NO modifiche incluse-NO report;10%;P
+Social & Reputation;IG-START;Instagram Start;1440.0;;120.0;ann/plurirt/;2 post/mese-2 modifiche/anno incluse report bimestrale;10%;P
+Social & Reputation;IG-START6;Instagram Start 6 mesi;720.0;;120.0;semestrale;2 post/mese 1 modifica/semestre inclusa report bimestrale;10%;P
+Social & Reputation;SOC-SHOP;Social Shops;290.0;;;una tantum;SIGLA SECONDARIA-Apertura shops su FB eIG;no sconto;P
+Social & Reputation;SOC-MOD;Social Modifiche;290.0;;;una tantum;SIGLA SECONDARIA-12 modifiche/anno;no sconto;P
+Social & Reputation;SOC-ADV15;Social ADV 15€;15.0;;;una tantum;SIGLA SECONDARIA IN CONCESSIONE Social adv su singolo post;no sconto;C
+Social & Reputation;SOC-ADVC;Social ADV custom;prev;prev.;;una tantum;SIGLA SECONDARIA IN CONCESSIONE campagna social adv customizzata;no sconto;C
+Social & Reputation;SOC-S1;Social Selfie 1 post;780.0;;65.0;ann/plurirt/;no adv incluso;10%;P
+Social & Reputation;SOC-S2;Social Selfie 2 post;1315.0;;110.0;ann/pluri/rt;include campagna adv SOC-ADVS;10%;P
+Social & Reputation;SOC-S4;Social Selfie 4 post;2650.0;;199.0;ann/plurirt/;include campagna adv SOC-ADVM;10%;P
+Social & Reputation;SOC-S6;Social Selfie 6 post;3585.0;;221.0;ann/plurirt/;include campagna adv SOC-ADVM;10%;P
+Social & Reputation;SOC-S8;Social Selfie 8 post;4120.0;;343.0;ann/plurirt/;Include campagna adv SOC-ADVL;10%;P
+Social & Reputation;SOC-S10;Social Selfie 10 post;4650.0;;388.0;ann/plurirt/;include campagna adv SOC-ADVL;10%;P
+Social & Reputation;SOC-ADVS;Social Selfie campagna adv taglia S;60.0;;;una tantum;inclusa nella sigla SOC-S2-Non vendibile singolarmente;no sconto;C
+Social & Reputation;SOC-ADVM;Social Selfie campagna adv taglia M;80.0;;;una tantum;inclusa nella sigla SOC-S4 eSOC-S6-Non vendibile singolarmente;no sconto;C
+Social & Reputation;SOC-ADVL;Social Selfie campagna adv taglia L;100.0;;;una tantum;inclusa nella sigla SOC-S8 e SOC-S10-Non vendibile singolarmente;no sconto;C
+Social & Reputation;TT-SET;TikTok Account e Canale;299.0;;;una tantum;Apertura e configurazione account TikTok Business;no sconto;P
+Social & Reputation;TY-SET;YouTube-Account e canale;299.0;;;una tantum;Apertura e configurazione canale YouTube;no sconto;P
+Social & Reputation;TT-YT-SET;Tik Tok e YouTube Account e Canale;399.0;;;una tantum;Apertura e configurazione account TikTok Business e canale YouTube;no sconto;P
+Social & Reputation;TT-ADVD;Tik Tok Advertising Daily;100.0;;;una tantum;Sponsorizzazione Video Su TikTok Quota traffico: 50%;no sconto;C
+Social & Reputation;SI2FL;campagna fb adv per Like;150.0;;;annuale;campagna per aumento Like Quota traffico 40%;no sconto;C
+Social & Reputation;SI2FOP;campagna fb adv per singolo Post;150.0;;;annuale;campagna sponsorizzazione post. Quota traffico 40%;no sconto;C
+Social & Reputation;SI2FV;campagna fb adv video views;150.0;;;annuale;campagna sponsorizzazione video. Quota traffico 60%;no sconto;C
+Social & Reputation;SI2FW;campagna fb adv per traffico Sito;150.0;;;annuale;campagna traffico verso sito. Quota traffico 60%;no sconto;C
+Social & Reputation;SI2FC;campagna fb adv custom;prev;;;annuale;campagna adv custom;no sconto;C
+Social & Reputation;SI2FLA;campagna fb Lead ads;400.0;;;annuale;campagna per la generazione di lead quota traffico 50%;no sconto;C
+Social & Reputation;LNKPro;Linkedin-Realizzazione Profilo personale;630.0;;;una tantum;Realizzazione o restyling del profilo Linkedin Business;max 15%;P
+Social & Reputation;LNKAZ;Linkedin-Apertura Pagina Aziendale;630.0;;;una tantum;Realizzazione o restyling del profilo Linkedin Business;max 15%;P
+Social & Reputation;LNKc12;Linkedin-Realizzazione 12 articoli e 24 post;1490.0;;;una tantum;Realizzazione articoli e post. Sigla principale;max 15%;P
+Social & Reputation;LNKc24;Linkedin Realizzazione 24 articoli e 48 post;2390.0;;;una tantum;Realizzazione articoli e post. Sigla principale.;max 15%;P
+Social & Reputation;LNKc36;Linkedin Realizzazione 36 articoli e 72 post;3390.0;;;una tantum;Realizzazione articoli e post. Sigla principale;max 15%;P
+Social & Reputation;LNKL12;Linkedin-Realizz. articoli e post in inglese. 12 articoli e 24 post;1490.0;;;una tantum;Realizzazione articoli e post in inglese.;max 15%;P
+Social & Reputation;LNKL24;Linkedin Realizz. articoli e post in inglese 24 articoli e 48 post;2390.0;;;una tantum;Realizzazione articoli e post in inglese;max 15%;P
+Social & Reputation;LNKL36;Linkedin-Realizz articoli e post in inglese 36 articoli e 72 post;3390.0;;;una tantum;Realizzazione articoli e post in inglese;max 15%;P
+Social & Reputation;LNKP12;Linkedin-Pubblicazione 12 articoli e 24 post;400.0;;;annuale;Pubblicaz articoli e post in un anno. Sigla secondaria compatibile con LNKC12;max 15%;P
+Social & Reputation;LNKP24;Linkedin Pubblicazione 24 articoli e 48 post;600.0;;;annuale;Pubblicaz articoli e post in un anno, Sigla secondaria compatibile con LNKc24;max 15%;P
+Social & Reputation;LNKP36;Linkedin-Pubblicazione 36 articoli e 72 post;900.0;;;annuale;Pubblicaz, articoli e post in un anno. Sigla secondaria compatibile con LNKc36;max 15%;P
+Social & Reputation;LNKC;Linkedin-Servizio customizzato;prev;;;contratto;Progetto customizzato;no sconto;P
+Social & Reputation;SIR P;Si Reputation Premium;1990.0;1990.0;191.0;ann/pluri-rt;include 3 artt e Supervisione Resp. Prod., SIR SFA, SIR FB;max 15%;P
+Social & Reputation;SIR E;Si Reputation Elite;3690.0;3690.0;354.0;ann/pluri-rt;include 3 artt e Superv. Resp. Prod, SVA, SIR SFB, SIR FB, SIR R12 e n.2 SIR YT.;max 15%;P
+Social & Reputation;SIR CE;Sil Reputation Comunicazione Eventi;3690.0;;354.0;annuale;Superv. Resp. Prod, giornalista e operatori evento, SVB, nr. 3 SIR YT, SIR FB;no sconto;P
+Social & Reputation;SIR UF;SiPress Ufficio Stampa;4970.0;;476.0;una tantum;Acconto 30% alla firma, saldo entro 60 giorni. servizio per una notizia/argomento;max 15%;P
+Social & Reputation;SIR V;Si Reputation Video;3690.0;3690.0;354.0;ann/plurirt-;Include Supervisione Resp. Prod, SVB, SIR FB, n.3 SIR YT, SIR R6;max 15%;P
+Social & Reputation;SIR CU;SiReputation custom;prev;;;contratto;servizio customizzato;no sconto;P
+Social & Reputation;SIR ASKA;SiReputation Aska;5500.0;;;una tantum;Sigla secondaria compatibile con SIR V. Adattamento video già pubblicato sul canale CdE;max 50%;P
+Social & Reputation;SIR IV;Si Rep-intervista video agg va;880.0;;84.0;ann/pluri;sigla secondaria Intervista video aggiuntiva. Include SVA;no sconto;P
+Social & Reputation;SIR R6;SiRep Reel (n. 6);600.0;;;una tantum;produz max 6 reel da video sigla principale. Include SVA. Inclusa in SIRE;no sconto;P
+Social & Reputation;SIR R12;SRep-Reel (n. 12);1200.0;;;una tantum;produz. max 12 reel da video sigla principale. Include SVB. Inclusa in SIR V;no sconto;P
+Social & Reputation;SIR SFA;Si Rep servizio foto tipo A;280.0;;;una tantum;sigla secondaria-Servizio fotografico 4 scatti. Compatibile anche con sigle Si News;no sconto;O
+Social & Reputation;SIR SFB;Si Rep-servizio foto tipo B;400.0;;;una tantum;sigla secondaria Realizzaz. serv. fotografico 5/6 scatti. Compatibile anche con sigle Si News;no sconto;O
+Social & Reputation;SIR SVA;SiRep-servizio video tipo A;300.0;;;una tantum;sigla secondaria Intervista con giornalista, camera fissa, montaggio incluso;no sconto;O
+Social & Reputation;SIR SVB;SitRep-servizio video tipo B;600.0;;;una tantum;sigla secondaria - Riprese e immagini, servizio fotografico, montaggio escluso;no sconto;O
+Social & Reputation;SIR FB;Si Rep-campagna Facebook adv;100.0;;;una tantum;sigla secondaria-realizzaz. post, impostaze attivaz. campagna, quota traffico 30€;no sconto;C
+Social & Reputation;SIR YT;Si Rep campagna You Tube adv;80.0;;;una tantum;sigla secondaria realizzaz. post, impostaz e attivaz. campagna, quota traffico 30€;no sconto;C
+Social & Reputation;SIR TR;SiRep-traduzione 1 articolo;190.0;;18.0;ann/pluri;sigla secondaria Traduzione in altra lingua di 1 articolo;no sconto;O
+Social & Reputation;CdEN1;Corriere dell Economia News 1 art.;460.0;;44.0;annuale;servizio press release su Corriere dell'Economia, 1 articolo;max 15%;P
+Social & Reputation;CdEN3;Corriere dell'Economia News 3 artt.;990.0;;95.0;annuale;servizio press release su Corriere dell'Economia, 3 articoli;max 15%;P
+Social & Reputation;ADK1;ADN Kronos 1 comunicato;930.0;;;annuale;con servizio giornalistico;15%;P
+Social & Reputation;ADK3;ADN Kronos 3 comunicati/anno;2130.0;;;annuale;con servizio giornalistico;15%;P
+Social & Reputation;ADK6;ADN Kronos 6 comunicati/anno;3870.0;;;annuale;con servizio giornalistico;15%;P
+Social & Reputation;ADKC;ADN Kronos custom;prev;;;annuale;servizio customizzato comunicati con testi forniti dal cliente;no sconto;P
+Social & Reputation;ADKV;ADN Kronos link video embedded;730.0;;;una tantum;Inserimento video all'interno dell'articolo. Compatibile con SIR V, SIR E, SIR CE;15%;P
+Si!Happy;SHOSP;Si!Happy One Shot Plus;210.0;;;3 mesi;SiHappy One Shot con quota facebook advertising incrementata (€50);no sconto;P
+Si!Happy;SHSEO;Si!Happy Seo;490.0;490.0;47.0;ann/pluri;Fino a 5 vetrine/annunci a cura del tutor, no FB adv, no credenziali;max 10%;P
+Si!Happy;SHint;Si!Happy International;1690.0;1690.0;162.0;ann/pluri;1 stato annunci illimitati Cliente, no tutor, no FB adv;no sconto;P
+Si!Happy;SHintT;Si!Happy International Top;2690.0;2690.0;258.0;ann/pluri;1 stato annunci illimitati Cliente, 12 annunci tutor, no FB adv;max 10%;P
+Si!Happy;SHintOS;Si!Happy International One Shot;690.0;;;ann/pluri;1 annuncio tutor, 1 stato, no FB adv;no sconto;P
+Si!Happy;SH3;Si!Happy 3 offerte;499.0;499.0;;ann/pluri;3 offerte Tutor con fb adv incluso, annunci illimitati del Cliente senza adv.;max 10%;P
+Si!Happy;SH6;Si!Happy 6 offerte;690.0;690.0;66.0;ann/pluri;6 offerte Tutor con fb adv incluso, annunci illimitati del Cliente senza adv;max 10%;P
+Si!Happy;SH9;Si!Happy 9 offerte;990.0;990.0;95.0;ann/pluri;9 offerte Tutor con fb adv incluso. annunci illimitati del Cliente senza adv;max 10%;P
+Si!Happy;SH12;Si!Happy 12 offerte;1190.0;1190.0;114.0;ann/pluri;12 offerte Tutor con fb adv incluso. annunci illimitati del Cliente senza adv;max 10%;P
+Si!Happy;SH24;Si!Happy 24 offerte;1890.0;1890.0;181.0;ann/pluri;24 offerte Tutor con fb adv incluso annunci illimitati del Cliente senza adv;max 10%;P
+Si!Happy;SHEC12;Si!Happy 12 offerte sito eComm;990.0;990.0;95.0;ann/pluri;Sigla secondaria per eCommerce-12 offerte Tutor da sito eComm fb adv incluso. No annunci Cliente;max 10%;P
+Si!Happy;SHC;Si!Happy custom;prev.;prev.;prev.;ann/pluri;Progetto Si!Happy a preventivo;no sconto;P
+Si!Happy;SHST1;Si!Happy Store One;190.0;;18.0;una tantum;SIGLA SECONDARIA per SH6/9/12/24-1 annuncio/prodotto Tutor +1 annuncio a cura del cliente;no sconto;P
+Si!Happy;SHSTP;Si!Happy Store Plus;1290.0;;124.0;una tantum;SIGLA SECONDARIA SH6/9/12/24-duplicazione annunci previsti dalla sigla principale 20 annunci cliente;no sconto;P
+Si!Happy;SI2SH-ADV;campagna fb adv su annuncio;150.0;;;annuale;Sigla secondaria IN CONCESSIONE. Per SH3/6/9/12/24, SHint, SHintT, SHintOS. Adv: 60%;no sconto;C
+Si!Happy;SHGO;Si!Happy Store Go;890.0;890.0;85.0;ann/pluri;5 annunci Tutor con fb adv incluso 20 annunci a cura del Cliente;10%/20%;P
+Si!Happy;SHPLAY;Si!Happy Store Play;1290.0;1290.0;124.0;ann/pluri;10 annunci Tutor con fb adv incluso +30 annunci a cura del Cliente;10%/20%;P
+Si!Happy;SHBUILD;Si!Happy Store Build;1790.0;1790.0;172.0;ann/pluri;15 annunci Tutor con fb adv incluso 50 annunci a cura del Cliente;10%/20%;P
+Video (SI2Video Produzione);VF6;Video Flash 6 secondi;350.0;;;una tantum;"Video 6"" da foto/video del cliente o da repertorio-speaker";max 10%;P
+Video (SI2Video Produzione);VF15;Video Flash 15 secondi;450.0;;;una tantum;"Nr 1 video 15"" da foto/video del cliente o da repertorio-Speaker";max 10%;P
+Video (SI2Video Produzione);VST30;Video Standard;690.0;;;una tantum;"Video 30"" da foto/video del cliente o da repertorio speaker";max 10%;P
+Video (SI2Video Produzione);VS1;Video Social-1 video;290.0;;;una tantum;"Nr 1 video 15""/30"". Template a scelta, foto/video da cliente/repertorio. NO speaker";max 10%;P
+Video (SI2Video Produzione);VS4;Video Social-4 video;790.0;;;una tantum;"Nr 4 video 15""/30"". Template a scelta, foto/video da cliente/repertorio. NO speaker";max 10%;P
+Video (SI2Video Produzione);VCT;Video Cartoon;1150.0;;;una tantum;"Video 60"" stile cartoon-grafiche e immagini ns archivio. No animaz.original-speaker";max 10%;P
+Video (SI2Video Produzione);VNSV15;Video Netflix 15 sec.;1750.0;;;una tantum;"Nr. 1 video 15"". Include VSOPP e speaker";max 10%;P
+Video (SI2Video Produzione);VNSV30;Video Netflix 30 sec.;1750.0;;;una tantum;"Nr. 1 video 30"". Include VSOPP e speaker";max 10%;P
+Video (SI2Video Produzione);VRH4;Video Reel Human;1350.0;;;una tantum;Nr 4 video max 60 cad. con girato Operatore. Include VSOP. No speaker e pubblicaz social non inclusa.;max 10%;P
+Video (SI2Video Produzione);VP;Video Premium;1900.0;;;una tantum;"Nr 3 video: 120"" +30""+6"" include Servizio Operatore Video (VSOP), speaker.";max 10%;P
+Video (SI2Video Produzione);VE;Video Emotion;2250.0;;;una tantum;"Nr. 3 video: 120"" +30"" +15"", Include VSGR, VSOPP, Speaker.";max 10%;P
+Video (SI2Video Produzione);VFPV;Video First Person View;2190.0;;;una tantum;First Person View. Include Servizio Drone FPV (VSDFPV) e Servizio trasferta operatore (VTOFPV);no sconto;O
+Video (SI2Video Produzione);VCOM;Video Comunic@;3650.0;;;una tantum;"Nr 6 video (1 istituz.le+ 30"" +1 VS1+3 video episodi), Include VSOPP, VSGR, ADK1, SOCADVCOM";max 15%;P
+Video (SI2Video Produzione);VC;Video Custom;preventivo;;;una tantum;Progetto Video Customizzato;no sconto;P
+Video (SI2Video Produzione);VCDE;Video Corriere dell'Economia;2450.0;;;una tantum;"1 video da 120"" su CORRIERE DELL'ECONOMIA. Include versione da 30"" e 15, VSGR, VSOPP e Speaker";max 10%;P
+Video (SI2Video Produzione);VR512;Video Reel Smart (12 video);1499.0;;;una tantum;;no sconto;O
+Video (SI2Video Produzione);YTA;You Tube account e canale;299.0;;;una tantum;Apertura e configurazione canale YouTube;max 15%;P
+Video (SI2Video Produzione);SFPRO;Servizio Foto Professionale;490.0;;;una tantum;nr 44 foto professionali non stampate.;no sconto;O
+Video (SI2Video Produzione);SFC2;Servizio Fotografico Custom;preventivo;;;una tantum;servizio fotografico customizzato, a preventivo;no sconto;O
+Video (SI2Video Produzione);VSDR;Servizio Drone;200.0;;;una tantum;sigla secondaria per VE, VP e VRH4;no sconto;O
+Video (SI2Video Produzione);VSOP;Servizio operatore video;390.0;;;una tantum;sigla secondaria per Si2Video e Si2Video Site Inclusa in VP e VRH4;no sconto;O
+Video (SI2Video Produzione);VSOP2;Servizio operatore video (2 uscita);190.0;;;una tantum;seconda uscita operatore compatibile con VRS12;no sconto;NP
+Video (SI2Video Produzione);VSOPP;Servizio operatore video plus;540.0;;;una tantum;sigla secondaria inclusa in VE e VCOM. Compatibile con VFPV e VC;no sconto;O
+Video (SI2Video Produzione);VSPKF1;Video Speakeraggio Fascia 1;120.0;;;una tantum;max speakeraggio: 15 secondi-1 video da 15 sec. oppure 2 video da 6 sec. Per VF6-VF15;no sconto;O
+Video (SI2Video Produzione);VSPKF2;Video Speakeraggio Fascia 2;280.0;;;una tantum;max speakeraggio: 60 sec.-1 video da 60 sec. O. 2 video da 30 sec. o 4 da 15 sec. Per VST30-VS1-VCT;no sconto;O
+Video (SI2Video Produzione);VSPKF3;Video Speakeraggio Fascia 3;400.0;;;una tantum;max speak: 120 sec. 1 video da 120 sec. oppure 2 video da 60 sec. o 4 da 30 sec, ecc.. Per VP-VCDE-VE-VS4;no sconto;O
+Video (SI2Video Produzione);VSPKF4;Video Speakeraggio Fascia 4;790.0;;;una tantum;max speak: 240 secondi 1 video da 240 sec. oppure 2 video da 120 sec. o 4 da 60 sec, ecc. Per VCOM VFPV;no sconto;O
+Video (SI2Video Produzione);VSPKC;Video Speakeraggio;preventivo;;;una tantum;Sigla secondaria per speakeraggio customizzato;no sconto;O
+Video (SI2Video Produzione);VSGR;Servizio giornalista;160.0;;;una tantum;sigla secondaria inclusa in VE. Non vendibile singolarmente;no sconto;O
+Video (SI2Video Produzione);VSPUB;Pubblicaz video su canali social;99.0;;;una tantum;Pubblicazione di nr. 5 video (VS1, VS4, VHR4, VRS5, VRP5, VRS12) nei canali Social del Cliente gestiti da Pagine Si;no sconto;O
+Video (SI2Video Produzione);VTO;Servizio Trasferta Operatore;200.0;;;una tantum;Solo per servizi da effettuare nelle isole (Sicilia e Sardegna escluse). Compatibile con VE, VP, VCOM, VRH4 e VCdE;no sconto;NP
+Video (SI2Video Produzione);VTOFPV;Servizio Trasferta Operatore FPV;300.0;;;una tantum;sigla secondaria inclusa in VFPV;no sconto;NP
+Video (SI2Video Produzione);SOCADVCOM;Social adv Video Comunica;300.0;;;una tantum;sigla secondaria inclusa nella sigla Video Comunica. Non vendibile singolarmente;no sconto;C
+Netflix (Si2Video Distribuzione);NSVC;Netflix Spot custom;prev;;;una tantum;Obbligatorio Acconto 20%. Campagna adv max 30 gg. Compatibile con video VP, VE, VCOM, VCDE, VCT;no sconto;C
+Amazon Prime Video;PSV415;"Prime Video Spot 15"" 40.000 impr.";2390.0;;;una tantum;Obbligatorio Acconto 20%. Compatibile con video VP, VE, VCOM, VCDE, VCT;no sconto;C
+Amazon Prime Video;PSV430;Prime Video Spot 30 40.000 impr;2990.0;;;una tantum;Obbligatorio Acconto 20%. Compatibile con video VP, VE, VCOM, VCDE, VCT;no sconto;C
+Amazon Prime Video;PSV715;"Prime Video Spot 15"" 70.000 impr.";3990.0;;;una tantum;Obbligatorio Acconto 20%. Compatibile con video VP, VE, VCOM, VCDE, VCT;no sconto;C
+Amazon Prime Video;PSV730;Prime Video Spot 30 70.000 impr.;4990.0;;;una tantum;Obbligatorio Acconto 20%. Compatibile con video VP, VE, VCOM, VCDE, VCT;no sconto;C
+Amazon Prime Video;PSVC;Prime Video Spot custom;prev;;;una tantum;Obbligatorio Acconto 20%. Compatibile con video VP, VE, VCOM VEDE, VCT;no sconto;C
+DAZN (SI2Video Distribuzione);DZNRollz;"DAZN Pre Roll Video Max 20""";1400.0;;;una tantum;Geolocalizzato provincia 20.000 impressions;no sconto;C
+Sil2Logo;Si2Log;Sil2 Logo realizzazione logo;990.0;;;annuale;Creazione/restyling del logo nel vari formati: carta, web e social;NO sconto;P
+Sil2Logo;Si2LogPro;Sil2 Logo realizzazione logo Pro;1850.0;;;annuale;Creazione/restyling del logo nei vari formati: carta, web e social, realizzazione brand guideline;NO sconto;P
+Blog & Mad;S2Blog;Blog territoriale;350.0;350.0;34.0;ann/pluri;Banner+Frazionata elenco Sil;max 10%;P
+Blog & Mad;Mad;Mad territoriale;350.0;350.0;34.0;ann/pluri;Scheda pop-up + Frazionata elenco Sit;max 10%;P
+Dem & sms;Si2Sms 250;da 1.000 a 2.999 sms;0.25;;;una tantum;ordine min. 1.000 sms invio unico;no sconto;P
+Dem & sms;Si2Sms 200;da 3.000 a 9.999 sms;0.2;;;una tantum;invio unico;no sconto;P
+Dem & sms;Si2Sms 160;da 10.000 a 29.999 sms;0.16;;;una tantum;Invio unico;no sconto;P
+Dem & sms;Si2Sms 140;da 30.000 a 49.999 sms;0.14;;;una tantum;Invio unico;no sconto;P
+Dem & sms;Si2Sms 120;da 50.000 a 99.999 sms;0.12;;;una tantum;Invio unico;no sconto;P
+Dem & sms;Si2Sms 105;oltre 100.000 sms;0.11;;;una tantum;invio unico;no sconto;P
+Dem & sms;Si2SmsB5;da 5.000 a 9.999 sms B2B;0.25;;;una tantum;cluster B2B-ordine min. 5.000 sms-invio unico;no sconto;P
+Dem & sms;Si2SmsB10;da 10.000 a 29.999 B2B;0.22;;;una tantum;cluster B2B-invio unico, Per contatti disponibili chiedere a sms@paginesi.it;no sconto;P
+Dem & sms;Si2SmsB30;da 30.000 a 49.999 B2B;0.2;;;una tantum;cluster B2B-invio unico. Per contatti disponibili chiedere a sms@paginesi.it;no sconto;P
+Dem & sms;Si2SmsB50;da 50.000 a 99.999 B2B;0.17;;;una tantum;cluster B2B invio unico. Per contatti disponibili chiedere a sms@paginesi.it;no sconto;P
+Dem & sms;Si2Sms MP;Mittente Personalizzato;0.09;;;annuale;Sigla secondaria. Aggiungere al costo della sigla SMS. Moltiplicare per num. SMS acquistati;no sconto;P
+Dem & sms;Si2Dem 30;da 20.000 a 49.999 mail;0.03;;;annuale;ordine min. 20.000 mail invio unica campagna, non suddivisibile;no sconto;P
+Dem & sms;Si2Dem 27;da 50.000 a 99.999 mail;0.027;;;annuale;ordine min. 20.000 mail invio unica campagna, non suddivisibile;no sconto;P
+Dem & sms;Si2Dem 25;da 100.000 a 199.999 mail;0.025;;;annuale;ordine min. 20.000 mail-invio unica campagna, non suddivisibile;no sconto;P
+Dem & sms;Si2Dem 20;da 200.000 a 299.999 mail;0.02;;;annuale;ordine min. 20.000 mail invio unica campagna, non suddivisibile;no sconto;P
+Dem & sms;Si2Dem 18;da 300.000 a 499.999 mail;0.018;;;annuale;ordine min. 20.000 mail-invio unica campagna, non suddivisibile;no sconto;P
+Dem & sms;Si2Dem 16;oltre 500.000 mail;0.016;;;annuale;ordine min. 20.000 mall invio unica campagna, non suddivisibile;no sconto;P
+Dem & sms;Si2Dem CR;Creatività;150.0;;;annuale;Costo per campagna. Aggiungere al costo della campagna DEM acquistata;no sconto;P
